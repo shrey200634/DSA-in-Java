@@ -27,7 +27,7 @@ public class maxSumAfterPartitioning {
         int maxi=0 ;
         int maxSum =0;
 
-
+// for loop 
         for ( int j =index ; j< Math.min(n , index+k) ; j++){
             len++ ;
             maxi = Math.max(maxi , nums[j]);
