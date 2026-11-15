@@ -43,7 +43,7 @@ public class Dungeon {
         
     }
 
-
+    // this is the optimal solution for this 
     public int OptimisedSol (int[][] dungeon) {
         int row = dungeon.length;
         int col = dungeon[0].length;
