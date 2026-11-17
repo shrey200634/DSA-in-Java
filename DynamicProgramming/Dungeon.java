@@ -15,6 +15,8 @@ public class Dungeon {
         return solve (0,0,dungeon , dp);
         
     }
+
+    //private function
     private int solve ( int i , int j , int [][]nums , int [][] dp   ){
         int row = nums.length ;
         int col = nums[0].length ;
