@@ -49,6 +49,7 @@ class BurstBaloon {
 
 
     class Solution {
+        // this is the max tabulation sum
     public int maxCoins(int[] nums) {
 
         int n = nums.length ;
